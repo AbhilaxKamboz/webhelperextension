@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Helper Web Extension",
+  "version": "1.0.0",
+  "description": "Small text utility and conversion tools.",
+  "action": {
+    "default_title": "Helper Web Extension",
+    "default_popup": "index.html"
+  }
+}
